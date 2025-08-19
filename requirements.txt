@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+tensorflow~=2.15
+requests
+python-dotenv
+ta
+joblib
+matplotlib
